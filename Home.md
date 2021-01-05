@@ -81,5 +81,5 @@ Short version: Yes. But mind the license (see below)!
 
 
 ## 6. Copyright and license
-© by FOLF founded by Damon Leven and AdmiralEmser.
+© by FOLF-projects founded by Damon Leven and AdmiralEmser.
 This project is licensed as MIT. For further information, check out the [license file](https://github.com/FOLF-projects/folf-namespace/blob/main/LICENSE) in this repository.
