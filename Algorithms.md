@@ -1,5 +1,3 @@
-# Algorithms
-
 ## folf::algorithms::euclidean_algorithm(unsigned short int, unsigned short int)
 Input: (unsignrd short int NUMBER_ONE, unsigned short int NUMBER_TWO)
 
