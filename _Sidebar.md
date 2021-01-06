@@ -1,4 +1,4 @@
-# Sites
+# Pages
 **[Home](https://github.com/FOLF-projects/folf-namespace/wiki)**
 
 **Contents of FOLF-namespace**
@@ -11,4 +11,7 @@
 
 * [numberOperations](https://github.com/FOLF-projects/folf-namespace/wiki/numberOperations)
 
-_Coming soon..._
+***
+
+_Last update of pages:_
+_06.01.2021_
