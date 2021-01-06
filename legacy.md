@@ -1,3 +1,9 @@
+# **OUTDATED!**
+
+This part of FOLF-namespace is not longer officially supportet. We recommend to not use it.
+
+***
+
 # Benchmark/Timer
 ## folf::legacy::TimeBenchLegacy::setStartTime()
 Input: none
