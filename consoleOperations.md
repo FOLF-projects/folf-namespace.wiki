@@ -1,5 +1,3 @@
-# consoleOperations
-
 ## folf::consoleOperations::simpleLoadingAnimation(const char*, const bool*)
 Input: (const char* MESSAGE, const bool* FINISHED)
 
