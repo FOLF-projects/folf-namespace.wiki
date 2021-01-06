@@ -1,7 +1,7 @@
 # Sites
-[Home](https://github.com/FOLF-projects/folf-namespace/wiki)
+**[Home](https://github.com/FOLF-projects/folf-namespace/wiki)**
 
-Contents of FOLF-namespace
+**Contents of FOLF-namespace**
 
 * [algorithms](https://github.com/FOLF-projects/folf-namespace/wiki/Algorithms)
 
@@ -9,4 +9,4 @@ Contents of FOLF-namespace
 
 * [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
 
-Coming soon...
+_Coming soon..._
