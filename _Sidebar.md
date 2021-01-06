@@ -7,9 +7,9 @@
 
 * [consoleOperations](https://github.com/FOLF-projects/folf-namespace/wiki/consoleOperations)
 
-* [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
-
 * [numberOperations](https://github.com/FOLF-projects/folf-namespace/wiki/numberOperations)
+
+* [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy) (OUTDATED!)
 
 ***
 
