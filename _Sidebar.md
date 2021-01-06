@@ -1,10 +1,12 @@
 # Sites
 [Home](https://github.com/FOLF-projects/folf-namespace/wiki)
 
-[algorithms](https://github.com/FOLF-projects/folf-namespace/wiki/Algorithms)
+Contents of FOLF-namespace
 
-[consoleOperations](https://github.com/FOLF-projects/folf-namespace/wiki/consoleOperations)
+* [algorithms](https://github.com/FOLF-projects/folf-namespace/wiki/Algorithms)
 
-[legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
+* [consoleOperations](https://github.com/FOLF-projects/folf-namespace/wiki/consoleOperations)
+
+* [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
 
 Coming soon...
