@@ -9,4 +9,6 @@
 
 * [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
 
+* [numberOperations](https://github.com/FOLF-projects/folf-namespace/wiki/numberOperations)
+
 _Coming soon..._
