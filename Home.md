@@ -36,7 +36,7 @@ if(NOT folf_namespace_POPULATED)
   add_subdirectory(${folf_namespace_SOURCE_DIR} ${folf_namespace_BINARY_DIR} EXCLUDE_FROM_ALL)
 endif()
 ```
-After that you just need to link the library to your target
+After that you just need to link the library to your target:
 ```cmake
 add_executable(TARGET path/to/source)
 target_link_libraries(TARGET PRIVATE folf-namespace)
