@@ -9,7 +9,9 @@
 
 * [numberOperations](https://github.com/FOLF-projects/folf-namespace/wiki/numberOperations)
 
-* [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy) (OUTDATED!)
+**OUTDATED contents of FOLF-namespace**
+
+* [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
 
 ***
 
