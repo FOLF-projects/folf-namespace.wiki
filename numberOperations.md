@@ -6,7 +6,7 @@ Return type: boolean
 Purpose: Checks if NUMBER is a prime.
 
 
-## folf::numberOperations::primeSum(const unsigned long long *maxNum, unsigned long long*)
+## folf::numberOperations::primeSum(const unsigned long long*, unsigned long long*)
 Input: (const unsigned long long *MAX_NUMBER, unsigned long long *PRIME_SUM)
 
 Return type: none (void)
