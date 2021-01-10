@@ -28,3 +28,11 @@ Input: (int DENOMINATOR_NUMBER)
 Return type: boolean
 
 Purpose: This is a random generator. Chance is given by 1/DENOMINATOR_NUMBER.
+
+
+## folf::numberOperations::createVector()
+Input: (const unsigned int* START_NUMBER, const unsigned int* DESTINATION_NUMBER)
+
+Return type: signed int
+
+Purpose: Calculates a vector of two numbers, then returns the calculated number.
