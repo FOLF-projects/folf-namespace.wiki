@@ -5,7 +5,7 @@
 
 * [algorithms](https://github.com/FOLF-projects/folf-namespace/wiki/Algorithms)
 
-* [consoleOperations](https://github.com/FOLF-projects/folf-namespace/wiki/consoleOperations)
+* [conTool](https://github.com/FOLF-projects/folf-namespace/wiki/conTool)
 
 * [numTool](https://github.com/FOLF-projects/folf-namespace/wiki/numTool)
 
