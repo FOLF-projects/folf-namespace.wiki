@@ -7,7 +7,7 @@
 
 * [consoleOperations](https://github.com/FOLF-projects/folf-namespace/wiki/consoleOperations)
 
-* [numberOperations](https://github.com/FOLF-projects/folf-namespace/wiki/numberOperations)
+* [numTool](https://github.com/FOLF-projects/folf-namespace/wiki/numTool)
 
 * [timeOperations](https://github.com/FOLF-projects/folf-namespace/wiki/timeOperations)
 
