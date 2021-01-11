@@ -1,4 +1,4 @@
-## folf::numberOperations::checkPrime(const unsigned long long*)
+## folf::numTool::checkPrime(const unsigned long long*)
 Input: (const unsigned long long* NUMBER)
 
 Return type: boolean
@@ -6,7 +6,7 @@ Return type: boolean
 Purpose: Checks if NUMBER is a prime.
 
 
-## folf::numberOperations::primeSum(const unsigned long long*, unsigned long long*)
+## folf::numTool::primeSum(const unsigned long long*, unsigned long long*)
 Input: (const unsigned long long* MAX_NUMBER, unsigned long long* PRIME_SUM)
 
 Return type: none (void)
@@ -14,7 +14,7 @@ Return type: none (void)
 Purpose: Sums up all primes up to MAX_NUMBER and saves the value in PRIME_SUM.
 
 
-## folf::numberOperations::randomNum(int)
+## folf::numTool::randomNum(int)
 Input: (int MAX_NUMBER)
 
 Return type: unsigned long long
@@ -22,7 +22,7 @@ Return type: unsigned long long
 Purpose: Returns a random number between zero and MAX_NUMBER.
 
 
-## folf::numberOperations::isChance(int)
+## folf::numTool::isChance(int)
 Input: (int DENOMINATOR_NUMBER)
 
 Return type: boolean
@@ -30,7 +30,7 @@ Return type: boolean
 Purpose: This is a random generator. Chance is given by 1/DENOMINATOR_NUMBER.
 
 
-## folf::numberOperations::createVector()
+## folf::numTool::createVector()
 Input: (const unsigned int* START_NUMBER, const unsigned int* DESTINATION_NUMBER)
 
 Return type: signed int
