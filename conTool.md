@@ -1,4 +1,4 @@
-## folf::consoleOperations::simpleLoadingAnimation(const char*, const bool*)
+## folf::conTool::simpleLoadingAnimation(const char*, const bool*)
 Input: (const char* MESSAGE, const bool* FINISHED)
 
 Return type: none (void)
