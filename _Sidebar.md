@@ -9,9 +9,9 @@
 
 * [numTool](https://github.com/FOLF-projects/folf-namespace/wiki/numTool)
 
-* [timeOperations](https://github.com/FOLF-projects/folf-namespace/wiki/timeOperations)
+* [timeTool](https://github.com/FOLF-projects/folf-namespace/wiki/timeTool)
 
 ***
 
 _Last update of pages:_
-_10.01.2021_
+_11.01.2021_
