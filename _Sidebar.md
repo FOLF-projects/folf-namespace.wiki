@@ -11,10 +11,6 @@
 
 * [timeOperations](https://github.com/FOLF-projects/folf-namespace/wiki/timeOperations)
 
-**OUTDATED contents of FOLF-namespace**
-
-* [legacy](https://github.com/FOLF-projects/folf-namespace/wiki/legacy)
-
 ***
 
 _Last update of pages:_
