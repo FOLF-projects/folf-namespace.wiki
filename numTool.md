@@ -1,3 +1,8 @@
+# Includes:
+**_Calculation tools._**
+
+***
+
 ## folf::numTool::checkPrime(const unsigned long long*)
 Input: (const unsigned long long* NUMBER)
 
